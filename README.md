@@ -2,6 +2,9 @@
 
 An [ADBC](https://arrow.apache.org/adbc/) driver for [AWS Athena](https://aws.amazon.com/athena/), implemented in Go. Returns query results as Apache Arrow record batches.
 
+> [!WARNING]  
+> This project is no longer maintained. There is now an ADBC driver for Amazon Athena supported by AWS: https://adbc-drivers.org/drivers/athena/
+
 ## Prerequisites
 
 - Go 1.26+
